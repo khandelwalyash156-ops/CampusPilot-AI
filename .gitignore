@@ -1,0 +1,47 @@
+
+# Python
+.venv/
+.venv-*/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Databases and backups
+*.db
+*.sqlite
+*.sqlite3
+
+# Private student data
+student_data/
+knowledge_base/documents/
+knowledge_base/embeddings/
+knowledge_base/vector_db/
+
+# AI models and generated indexes
+*.faiss
+*.pkl
+*.gguf
+*.safetensors
+*.pt
+
+# Frontend dependencies and builds
+frontend/node_modules/
+frontend/dist/
+
+# Logs and temporary files
+*.log
+logs/
+temp/
+tmp/
+
+# Operating system
+.DS_Store
+Thumbs.db
